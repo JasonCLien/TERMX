@@ -1,0 +1,12 @@
+paths:
+  papers_dir: rawPDF
+  data_dir: data
+models:
+  # Optional local paths. Leave empty to use the default retrieval mode.
+  ocr_python: ""
+  embedding: ""
+  ollama: ollama
+  llm: qwen3:8b
+retrieval:
+  top_k: 5
+  backend: auto

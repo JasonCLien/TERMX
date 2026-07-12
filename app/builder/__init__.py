@@ -1,0 +1,2 @@
+"""Offline glossary builder."""
+

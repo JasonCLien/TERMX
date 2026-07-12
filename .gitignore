@@ -1,0 +1,20 @@
+# Local environments and configuration
+.venv/
+config.yaml
+
+# User-provided papers, generated results, and local models
+rawPDF/
+data/
+models/
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

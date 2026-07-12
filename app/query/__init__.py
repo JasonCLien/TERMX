@@ -1,0 +1,2 @@
+"""Local glossary query CLI."""
+

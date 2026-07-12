@@ -1,0 +1,11 @@
+pypdf>=4.0
+pymupdf>=1.24
+numpy>=1.24
+scikit-learn>=1.4
+jieba>=0.42
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+pyyaml>=6.0
+
+# Optional semantic search/OCR enhancements:
+# paddleocr
